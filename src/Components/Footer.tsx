@@ -1,3 +1,4 @@
+import { SITE } from '@/lib/site';
 import React from 'react';
 import Link from 'next/link';
 import { FaInstagram, FaWhatsapp } from 'react-icons/fa';
@@ -5,7 +6,7 @@ import { FaInstagram, FaWhatsapp } from 'react-icons/fa';
 const social = [
   {
     label: 'Instagram',
-    href: 'https://www.instagram.com/formen_mulltimarcas?igsh=MTcxNDB0bTNpNm5uZA==',
+    href: SITE.instagram,
     icon: <FaInstagram />,
   },
   {

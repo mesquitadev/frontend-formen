@@ -43,7 +43,7 @@ const links: LinkItem[] = [
   },
   {
     label: 'Instagram',
-    href: 'https://www.instagram.com/formen_mulltimarcas?igsh=MTcxNDB0bTNpNm5uZA==',
+    href: SITE.instagram,
     icon: <FaInstagram />,
   },
   {
@@ -51,16 +51,31 @@ const links: LinkItem[] = [
     icon: <FaRegClock />,
     image: {
       src: '/funcionamento.jpg',
-      alt: 'Horário de funcionamento da Formen Multimarcas',
+      alt: 'Mac Center, Shopping Passeio e Lumier Center: segunda a sábado, das 09h às 21h',
     },
   },
   {
-    label: 'Como chegar',
-    icon: <FaMapMarkerAlt />,
+    label: 'Horário de domingo',
+    icon: <FaRegClock />,
     image: {
-      src: '/enderecos.jpg',
-      alt: 'Endereços: Mac Center (Cohama, 2º piso, Loja 68) e Shopping Passeio (Cohatrac)',
+      src: '/funcionamento-domingo.jpg',
+      alt: 'Domingo: Mac Center e Lumier Center abertos das 10h às 17h',
     },
+  },
+  {
+    label: 'Localização — Mac Center',
+    href: 'https://maps.app.goo.gl/w5hZsnGTzarb66Rg7?g_st=iw',
+    icon: <FaMapMarkerAlt />,
+  },
+  {
+    label: 'Localização — Shopping Passeio',
+    href: 'https://www.google.com/maps/place/FORMEN+MULTIMARCAS/@-2.5348151,-44.1997469,930m/data=!3m2!1e3!4b1!4m6!3m5!1s0x7f691ec47abab81:0x25c7088997bb9f74!8m2!3d-2.5348151!4d-44.1997469!16s%2Fg%2F11_0fx5l7r?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D',
+    icon: <FaMapMarkerAlt />,
+  },
+  {
+    label: 'Localização — Lumier Center',
+    href: 'https://maps.app.goo.gl/fnb94SBff1w8eRzy7?g_st=iw',
+    icon: <FaMapMarkerAlt />,
   },
 ];
 
@@ -176,13 +191,13 @@ export default function Home() {
               São Luís — MA
             </p>
             <a
-              href="https://www.instagram.com/formen_mulltimarcas?igsh=MTcxNDB0bTNpNm5uZA=="
+              href={SITE.instagram}
               target="_blank"
               rel="noopener noreferrer"
               className="animate-rise mt-1 text-sm text-accent transition-colors hover:text-accent-hi"
               style={{ animationDelay: '0.14s' }}
             >
-              @formen_mulltimarcas
+              @formen_sllz
             </a>
           </header>
 

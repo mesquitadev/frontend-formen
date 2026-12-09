@@ -16,7 +16,7 @@ export const SITE = {
   phone: '+5598991526700',
   phoneDisplay: '(98) 99152-6700',
   whatsapp: 'https://wa.me/5598991526700',
-  instagram: 'https://www.instagram.com/formen_mulltimarcas',
+  instagram: 'https://www.instagram.com/formen_sllz/',
   catalog:
     'https://drive.google.com/drive/folders/1l8nba8xkwMhLFdFFyayIMkMjhLiEV-_j',
   city: 'São Luís',
@@ -62,7 +62,6 @@ export const SITE = {
       opens: '09:00',
       closes: '21:00',
     },
-    { days: ['Sunday'], opens: '13:00', closes: '20:00' },
   ],
 };
 

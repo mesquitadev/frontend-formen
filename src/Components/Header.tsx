@@ -1,3 +1,4 @@
+import { SITE } from '@/lib/site';
 import React from 'react';
 import Link from 'next/link';
 import { FaInstagram } from 'react-icons/fa';
@@ -27,7 +28,7 @@ const Header = () => {
             Catálogo
           </Link>
           <a
-            href="https://www.instagram.com/formen_mulltimarcas?igsh=MTcxNDB0bTNpNm5uZA=="
+            href={SITE.instagram}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram da Formen"
