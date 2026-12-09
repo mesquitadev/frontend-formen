@@ -63,6 +63,14 @@ const links: LinkItem[] = [
     },
   },
   {
+    label: 'Endereços das lojas',
+    icon: <FaMapMarkerAlt />,
+    image: {
+      src: '/enderecos.jpg',
+      alt: 'Mac Center: Cohama, 2º piso, loja 68; Shopping Passeio: Cohatrac; Lumier Center: Maiobão',
+    },
+  },
+  {
     label: 'Localização — Mac Center',
     href: 'https://maps.app.goo.gl/w5hZsnGTzarb66Rg7?g_st=iw',
     icon: <FaMapMarkerAlt />,
