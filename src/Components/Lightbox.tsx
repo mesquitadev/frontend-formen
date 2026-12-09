@@ -4,7 +4,7 @@ import { IoClose } from 'react-icons/io5';
 export type LightboxImage = { src: string; alt: string };
 
 interface LightboxProps {
-  image: LightboxImage | null;
+  image: LightboxImage[] | null;
   onClose: () => void;
 }
 
@@ -29,7 +29,7 @@ const Lightbox = ({ image, onClose }: LightboxProps) => {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={image.alt}
+      aria-label={image.map(img => img.alt).join('; ')}
       onClick={onClose}
       className="fixed inset-0 z-[100] grid place-items-center bg-black/85 p-4 backdrop-blur-sm"
     >
@@ -42,13 +42,20 @@ const Lightbox = ({ image, onClose }: LightboxProps) => {
         <IoClose />
       </button>
 
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={image.src}
-        alt={image.alt}
+      <div
         onClick={e => e.stopPropagation()}
-        className="animate-rise max-h-[85vh] w-auto max-w-full rounded-lg object-contain shadow-2xl ring-1 ring-accent/30"
-      />
+        className="flex max-h-[85vh] w-full max-w-2xl flex-col items-center gap-4 overflow-y-auto rounded-lg"
+      >
+        {image.map(img => (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            key={img.src}
+            src={img.src}
+            alt={img.alt}
+            className="animate-rise max-h-[85vh] w-auto max-w-full flex-none rounded-lg object-contain shadow-2xl ring-1 ring-accent/30"
+          />
+        ))}
+      </div>
     </div>
   );
 };

@@ -21,7 +21,7 @@ type LinkItem = {
   icon: ReactElement;
   href?: string;
   internal?: boolean;
-  image?: LightboxImage;
+  image?: LightboxImage[];
 };
 
 const links: LinkItem[] = [
@@ -49,39 +49,39 @@ const links: LinkItem[] = [
   {
     label: 'Horário de funcionamento',
     icon: <FaRegClock />,
-    image: {
-      src: '/funcionamento.jpg',
-      alt: 'Mac Center, Shopping Passeio e Lumier Center: segunda a sábado, das 09h às 21h',
-    },
-  },
-  {
-    label: 'Horário de domingo',
-    icon: <FaRegClock />,
-    image: {
-      src: '/funcionamento-domingo.jpg',
-      alt: 'Domingo: Mac Center e Lumier Center abertos das 10h às 17h',
-    },
+    image: [
+      {
+        src: '/funcionamento.jpg',
+        alt: 'Mac Center, Shopping Passeio e Lumier Center: segunda a sábado, das 09h às 21h',
+      },
+      {
+        src: '/funcionamento-domingo.jpg',
+        alt: 'Domingo: Mac Center e Lumier Center abertos das 10h às 17h',
+      },
+    ],
   },
   {
     label: 'Endereços das lojas',
     icon: <FaMapMarkerAlt />,
-    image: {
-      src: '/enderecos.jpg',
-      alt: 'Mac Center: Cohama, 2º piso, loja 68; Shopping Passeio: Cohatrac; Lumier Center: Maiobão',
-    },
+    image: [
+      {
+        src: '/enderecos.jpg',
+        alt: 'Mac Center: Cohama, 2º piso, loja 68; Shopping Passeio: Cohatrac; Lumier Center: Maiobão',
+      },
+    ],
   },
   {
-    label: 'Localização — Mac Center',
+    label: 'Mac center Cohama',
     href: 'https://maps.app.goo.gl/w5hZsnGTzarb66Rg7?g_st=iw',
     icon: <FaMapMarkerAlt />,
   },
   {
-    label: 'Localização — Shopping Passeio',
+    label: 'Shopping passeio Cohatrac',
     href: 'https://www.google.com/maps/place/FORMEN+MULTIMARCAS/@-2.5348151,-44.1997469,930m/data=!3m2!1e3!4b1!4m6!3m5!1s0x7f691ec47abab81:0x25c7088997bb9f74!8m2!3d-2.5348151!4d-44.1997469!16s%2Fg%2F11_0fx5l7r?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D',
     icon: <FaMapMarkerAlt />,
   },
   {
-    label: 'Localização — Lumier Center',
+    label: 'Lumier center Maiobão',
     href: 'https://maps.app.goo.gl/fnb94SBff1w8eRzy7?g_st=iw',
     icon: <FaMapMarkerAlt />,
   },
@@ -111,7 +111,7 @@ function LinkButton({
 }: {
   item: LinkItem;
   index: number;
-  onOpenImage: (img: LightboxImage) => void;
+  onOpenImage: (img: LightboxImage[]) => void;
 }) {
   const style = { animationDelay: `${0.06 * index}s` };
 
@@ -154,7 +154,7 @@ function LinkButton({
 }
 
 export default function Home() {
-  const [lightbox, setLightbox] = useState<LightboxImage | null>(null);
+  const [lightbox, setLightbox] = useState<LightboxImage[] | null>(null);
 
   return (
     <>
