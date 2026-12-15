@@ -9,6 +9,7 @@ import {
   FaInstagram,
   FaMapMarkerAlt,
   FaRegClock,
+  FaTags,
   FaTruck,
   FaUsers,
   FaWhatsapp,
@@ -29,6 +30,18 @@ const links: LinkItem[] = [
     label: 'Catálogo da loja',
     href: SITE.catalog,
     icon: <FaBoxOpen />,
+  },
+  {
+    label: 'Preços atacado e varejo',
+    icon: <FaTags />,
+    image: [
+      {
+        src: '/precos-condicoes-atacado.jpg',
+        alt: 'Atacado a partir de 5 itens, podendo mesclar produtos. Pix ou dinheiro: preço promocional; débito: +2%; crédito até 3x: +5%',
+      },
+      { src: '/precos-varejo.jpg', alt: 'Tabela de preços no varejo' },
+      { src: '/precos-atacado.jpg', alt: 'Tabela de preços no atacado' },
+    ],
   },
   {
     label: 'WhatsApp da loja',
