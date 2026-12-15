@@ -1,12 +1,12 @@
 // Configuração central de SEO/identidade.
 // IMPORTANTE: defina NEXT_PUBLIC_SITE_URL no ambiente de produção
-// (ex.: https://www.formenmultimarcas.com.br). O fallback abaixo é só
+// (ex.: https://formenslz.netlify.app). O fallback abaixo é só
 // um padrão; ajuste para o domínio real para canonical/OG/sitemap corretos.
 export const SITE = {
   name: 'Formen Multimarcas',
   shortName: 'Formen',
   url: (
-    process.env.NEXT_PUBLIC_SITE_URL || 'https://www.formenmultimarcas.com.br'
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://formenslz.netlify.app'
   ).replace(/\/$/, ''),
   description:
     'Formen Multimarcas: moda masculina em São Luís (MA). Curadoria das melhores marcas, catálogo online, pedidos pelo WhatsApp e delivery. Lojas no Mac Center (Cohama) e Shopping Passeio (Cohatrac).',

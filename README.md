@@ -36,7 +36,7 @@ Defina em `.env.local` (e no ambiente de produção):
 
 ```bash
 # URL pública do site — usada em canonical, Open Graph e sitemap.
-NEXT_PUBLIC_SITE_URL=https://www.formenmultimarcas.com.br
+NEXT_PUBLIC_SITE_URL=https://formenslz.netlify.app
 ```
 
 ## Estrutura
